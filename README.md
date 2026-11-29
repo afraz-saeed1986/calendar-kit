@@ -105,11 +105,12 @@ pnpm --filter @calendrix/demo dev   # open the demo in the browser
 
 ## Documentation
 
+- [Documentation site](https://afraz-saeed1986.github.io/calendar-kit/): live demos for React, Vue and Angular, the API reference and the ADRs
 - [React guide](docs/react.md): components, hooks and styling
 - [Time, time zones and the time field](docs/time.md)
 - [Dates and times as text](docs/text-input.md)
 - [Architecture](docs/architecture.md): how the core and adapters fit together
-- [API design](docs/api.md): the core API (design draft)
+- [Core API](docs/api.md): the core API reference
 - [Architecture decision records](docs/adr): why things are the way they are
 - [Roadmap](docs/roadmap.md): milestones and open questions
 - [Contributing](CONTRIBUTING.md)
