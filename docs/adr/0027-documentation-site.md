@@ -97,6 +97,11 @@ some parts are not done.
   resizing them by their content was fragile.
 - Range, multiple selection and time are sections of the pages of the pickers, not pages of
   their own.
+- Decision 6: the code under each demo is the source of the example. `copy-docs.mjs` reads it from
+  the three demo apps and highlights it with shiki, in a light and a dark theme, at build time. It
+  is saved in `components/snippets.json`, which is generated and ignored by git. The bundler does
+  not import it as raw text. The snippets that are written in the MDX files, such as the `minDate`
+  tabs, are not generated and can drift from the demos.
 
 **Found on the way**
 
@@ -111,8 +116,6 @@ some parts are not done.
 
 **Not done**
 
-- Decision 6: the snippets in the pages are written in the MDX files, not imported from the demo
-  sources. They can drift from the demos.
 - The API reference and the ADRs are in the site. `apps/docs/scripts/copy-docs.mjs` copies
   `docs/api.md` and `docs/adr/*.md` into `content/` before `dev` and `build`. The copies are ignored
   by git, so the Markdown in `docs/` is the only source. Links between ADRs point to the site, and
