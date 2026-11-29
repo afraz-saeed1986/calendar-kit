@@ -1,8 +1,29 @@
 {
   "name": "@calendrix/angular",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Angular components for calendrix: an accessible date and time picker with Persian (Jalali) and Gregorian support.",
   "license": "MIT",
+  "homepage": "https://afraz-saeed1986.github.io/calendar-kit/",
+  "bugs": "https://github.com/afraz-saeed1986/calendar-kit/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afraz-saeed1986/calendar-kit.git",
+    "directory": "packages/angular/projects/calendrix-angular"
+  },
+  "keywords": [
+    "calendar",
+    "datepicker",
+    "date-picker",
+    "time-picker",
+    "persian",
+    "jalali",
+    "rtl",
+    "accessibility",
+    "angular"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "peerDependencies": {
     "@angular/common": "^21.2.0",
     "@angular/core": "^21.2.0",

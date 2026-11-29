@@ -1,8 +1,27 @@
 {
   "name": "@calendrix/persian",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Persian (Jalali) calendar system for calendrix, backed by Intl.",
   "license": "MIT",
+  "homepage": "https://afraz-saeed1986.github.io/calendar-kit/",
+  "bugs": "https://github.com/afraz-saeed1986/calendar-kit/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afraz-saeed1986/calendar-kit.git",
+    "directory": "packages/persian"
+  },
+  "keywords": [
+    "calendar",
+    "jalali",
+    "persian",
+    "shamsi",
+    "solar-hijri",
+    "intl",
+    "calendrix"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "main": "./dist/index.cjs",
@@ -32,7 +51,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@calendrix/core": "workspace:*"
+    "@calendrix/core": "workspace:^"
   },
   "devDependencies": {
     "@calendrix/core": "workspace:*",

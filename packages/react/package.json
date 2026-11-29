@@ -1,8 +1,29 @@
 {
   "name": "@calendrix/react",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "React adapter for calendrix: hooks and components for an accessible date and time picker.",
   "license": "MIT",
+  "homepage": "https://afraz-saeed1986.github.io/calendar-kit/",
+  "bugs": "https://github.com/afraz-saeed1986/calendar-kit/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afraz-saeed1986/calendar-kit.git",
+    "directory": "packages/react"
+  },
+  "keywords": [
+    "calendar",
+    "datepicker",
+    "date-picker",
+    "time-picker",
+    "persian",
+    "jalali",
+    "rtl",
+    "accessibility",
+    "react"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": [
     "*.css"
